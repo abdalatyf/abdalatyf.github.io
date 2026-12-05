@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdalatyf Ahmed | Junior Data Analyst & Data Architect</title>
-    <meta name="description" content="Junior Data Analyst & Analytics Engineer specializing in Power BI Dashboards, SQL Star Schemas, Automated Python ETL Pipelines, Data Cleaning, and Web Scraping.">
+    <title>Abdalatyf Ahmed | Healthcare Data Analyst & Clinical Biostatistician</title>
+    <meta name="description" content="Healthcare Data Analyst & Clinical Biostatistician specializing in Python Biostatistics (SciPy, Statsmodels, Lifelines), EHR Cohort SQL, HIPAA Safe Harbor Pipelines, and Executive Power BI Systems.">
     <style>
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
@@ -17,7 +17,7 @@
 
         nav { position: fixed; top: 0; width: 100%; background: rgba(255,255,255,.95); backdrop-filter: blur(10px);
               border-bottom: 1px solid var(--border); z-index: 1000; padding: .8rem 2rem; }
-        .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-inner { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
         .logo { font-weight: 700; color: var(--primary); text-decoration: none; font-size: 1.1rem; }
         .nav-links { display: flex; gap: 1.2rem; list-style: none; }
         .nav-links a { text-decoration: none; color: var(--muted); font-size: .88rem; font-weight: 500; transition: color .2s; }
@@ -26,24 +26,24 @@
         /* 1. COVER / HERO */
         .hero { padding: 7.5rem 2rem 4rem; text-align: center; color: #fff;
                 background: linear-gradient(135deg, var(--primary-dark), var(--primary)); }
-        .hero-avatar { width: 190px; height: 190px; border-radius: 50%; object-fit: cover; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 8px 25px rgba(0,0,0,.25); margin-bottom: 1.4rem; }
+        .hero-avatar { width: 185px; height: 185px; border-radius: 50%; object-fit: cover; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 8px 25px rgba(0,0,0,.25); margin-bottom: 1.3rem; }
         .hero h1 { font-size: 2.4rem; font-weight: 800; }
-        .hero .subtitle { font-size: 1.2rem; opacity: .92; margin: .4rem 0 .8rem; }
-        .hero .tagline { opacity: .88; margin-bottom: 2rem; max-width: 760px; margin-left: auto; margin-right: auto; font-size: 1.05rem; }
+        .hero .subtitle { font-size: 1.22rem; opacity: .95; margin: .45rem 0 .85rem; font-weight: 600; }
+        .hero .tagline { opacity: .9; margin-bottom: 2rem; max-width: 800px; margin-left: auto; margin-right: auto; font-size: 1.04rem; }
         .btn { display: inline-block; margin: 0 .4rem; padding: .65rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: .9rem; transition: transform .2s, box-shadow .2s; }
         .btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
         .btn-primary { background: var(--accent); color: var(--text); }
         .btn-secondary { background: rgba(255,255,255,.15); color: #fff; border: 1px solid rgba(255,255,255,.3); }
 
-        section { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem; }
+        section { max-width: 1120px; margin: 0 auto; padding: 4rem 2rem; }
         .section-title { font-size: 1.8rem; font-weight: 700; color: var(--primary-dark); }
         .section-subtitle { color: var(--muted); margin-bottom: 2rem; font-size: .98rem; }
         .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.02); }
 
         /* USP BOX */
-        .usp-box { font-size: 1.08rem; font-weight: 600; color: var(--primary); border-left: 4px solid var(--primary); padding: 1rem 1.2rem; margin-bottom: 1.4rem; background: #f0fdfa; border-radius: 0 8px 8px 0; font-style: italic; }
+        .usp-box { font-size: 1.06rem; font-weight: 600; color: var(--primary); border-left: 4px solid var(--primary); padding: 1rem 1.2rem; margin-bottom: 1.4rem; background: #f0fdfa; border-radius: 0 8px 8px 0; font-style: italic; }
 
-        /* 3. EDUCATION & 5. EXPERIENCE CARDS */
+        /* TIMELINE CARDS */
         .timeline-card { border-left: 4px solid var(--primary); padding: 1.5rem 1.8rem; margin-bottom: 1.4rem; background: var(--surface); border-radius: 0 10px 10px 0; border-top: 1px solid var(--border); border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
         .timeline-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin-bottom: .4rem; }
         .timeline-title { font-size: 1.15rem; font-weight: 700; color: var(--primary-dark); }
@@ -52,21 +52,21 @@
         .timeline-card ul { padding-left: 1.2rem; font-size: .93rem; margin-top: .6rem; }
         .timeline-card li { margin-bottom: .4rem; }
 
-        /* 4. SKILLS GRID */
-        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem; }
+        /* SKILLS GRID */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 1.4rem; }
         .skill h3 { font-size: .98rem; color: var(--primary); margin-bottom: .8rem; display: flex; align-items: center; gap: .5rem; }
         .chip { display: inline-block; background: var(--bg); border: 1px solid var(--border); padding: .3rem .7rem; border-radius: 20px; font-size: .8rem; margin: 0 .3rem .4rem 0; font-weight: 500; }
 
-        /* 6. SERVICES GRID */
-        .grid-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
-        .service h3 { color: var(--primary-dark); font-size: 1.1rem; margin: .6rem 0 .4rem; }
+        /* SERVICES GRID */
+        .grid-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 1.5rem; }
+        .service h3 { color: var(--primary-dark); font-size: 1.08rem; margin: .6rem 0 .4rem; }
         .service p { font-size: .91rem; color: var(--text); }
         .icon { font-size: 2rem; }
 
-        /* 7. PROJECTS */
-        .project { margin-bottom: 2.2rem; border-left: 5px solid var(--primary); }
-        .project-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin-bottom: .4rem; }
-        .project h3 { color: var(--primary-dark); font-size: 1.25rem; }
+        /* PROJECTS */
+        .project { margin-bottom: 2.4rem; border-left: 5px solid var(--primary); }
+        .project-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .5rem; margin-bottom: .4rem; }
+        .project h3 { color: var(--primary-dark); font-size: 1.26rem; }
         .project-link { font-size: .88rem; font-weight: 600; color: var(--primary); text-decoration: none; }
         .project-link:hover { text-decoration: underline; }
         .meta { color: var(--muted); font-size: .88rem; margin-bottom: .8rem; font-weight: 500; }
@@ -74,26 +74,19 @@
         .tags span { background: #f0fdfa; color: var(--primary); padding: .25rem .65rem; border-radius: 4px; font-size: .78rem; font-weight: 600; border: 1px solid #ccfbf1; }
         .project ul { padding-left: 1.2rem; font-size: .94rem; }
         .project li { margin-bottom: .5rem; }
-        .sub-heading { color: var(--primary-dark); font-weight: 700; margin-top: .8rem; margin-bottom: .3rem; font-size: .96rem; }
-        .code-pill { font-family: Consolas, monospace; background: #f1f5f9; padding: .1rem .4rem; border-radius: 4px; font-size: .85rem; color: #0f766e; }
-        .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-top: 1.2rem; }
-        .shots img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
-        .status { display: inline-block; background: #ecfdf5; color: #047857; font-size: .75rem; font-weight: 700; padding: .2rem .6rem; border-radius: 4px; border: 1px solid #a7f3d0; margin-left: .5rem; }
+        .code-pill { font-family: Consolas, monospace; background: #f1f5f9; padding: .1rem .4rem; border-radius: 4px; font-size: .84rem; color: #0f766e; }
+        .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 1rem; margin-top: 1.3rem; }
+        .shots-compact { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-top: 1.2rem; }
+        .shots img, .shots-compact img { width: 100%; border-radius: 8px; border: 1px solid var(--border); box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+        .status { display: inline-block; background: #ecfdf5; color: #047857; font-size: .74rem; font-weight: 700; padding: .2rem .6rem; border-radius: 4px; border: 1px solid #a7f3d0; margin-left: .4rem; vertical-align: middle; }
 
-        /* 8. ACHIEVEMENTS STATS GRID */
-        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.4rem; }
-        .stat-card { text-align: center; padding: 2rem 1.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
-        .stat-number { font-size: 2.2rem; font-weight: 800; color: var(--primary); margin-bottom: .4rem; }
-        .stat-label { font-size: .95rem; font-weight: 700; color: var(--primary-dark); margin-bottom: .4rem; }
-        .stat-desc { font-size: .84rem; color: var(--muted); line-height: 1.5; }
-
-        /* 9. CONTACT */
+        /* CONTACT */
         .contact { text-align: center; color: #fff; border-radius: 16px; padding: 3.5rem 2rem;
                    background: linear-gradient(135deg, var(--primary-dark), var(--primary)); }
         .contact h2 { font-size: 1.8rem; margin-bottom: .8rem; }
-        .contact p { opacity: .92; max-width: 650px; margin: 0 auto 1.8rem; font-size: 1.02rem; }
+        .contact p { opacity: .92; max-width: 680px; margin: 0 auto 1.8rem; font-size: 1.02rem; }
         .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: .8rem; }
-        .contact-links a { color: #fff; font-weight: 600; text-decoration: none; padding: .55rem 1rem; background: rgba(255,255,255,.18); border-radius: 6px; font-size: .9rem; border: 1px solid rgba(255,255,255,.25); transition: background .2s, transform .2s; }
+        .contact-links a { color: #fff; font-weight: 600; text-decoration: none; padding: .55rem 1.05rem; background: rgba(255,255,255,.18); border-radius: 6px; font-size: .9rem; border: 1px solid rgba(255,255,255,.25); transition: background .2s, transform .2s; }
         .contact-links a:hover { background: rgba(255,255,255,.3); transform: translateY(-2px); }
 
         footer { text-align: center; padding: 2rem; color: var(--muted); font-size: .85rem; }
@@ -101,6 +94,7 @@
         @media (max-width: 860px) {
             .nav-links { display: none; }
             .hero h1 { font-size: 2rem; }
+            .shots { grid-template-columns: 1fr; }
             .project-header, .timeline-header { flex-direction: column; }
         }
     </style>
@@ -113,11 +107,11 @@
         <a href="#" class="logo">Abdalatyf Ahmed</a>
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Clinical & BI Projects</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
             <li><a href="#services">Services</a></li>
-            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </div>
@@ -127,253 +121,267 @@
 <header class="hero" id="cover">
     <img src="images/myPhoto.jpg" alt="Abdalatyf Ahmed Ibrahim" class="hero-avatar" onerror="this.style.display='none'">
     <h1>Abdalatyf Ahmed Ibrahim</h1>
-    <p class="subtitle">Junior Data Analyst & Analytics Engineer | Power BI · SQL · Python</p>
-    <p class="tagline">Transforming complex datasets and raw records into reliable relational architectures, automated ETL pipelines, and decision-ready Power BI cockpits.</p>
-    <a href="#projects" class="btn btn-primary">View Projects</a>
-    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+    <p class="subtitle">Healthcare Data Analyst & Clinical Biostatistician | Python · EHR SQL · Survival Analysis · Power BI</p>
+    <p class="tagline">Combining clinical domain fluency (ICD-10, LOINC, KDIGO, CMS HRRP, HIPAA Safe Harbor) with production Python biostatistics, multi-table SQL cohort pipelines, and executive Power BI architectures.</p>
+    <a href="#projects" class="btn btn-primary">Explore Clinical & BI Systems</a>
+    <a href="#contact" class="btn btn-secondary">Book a Workflow Audit</a>
 </header>
 
-<!-- 2. ABOUT (WITH USP INSIDE) -->
+<!-- 2. ABOUT -->
 <section id="about">
     <h2 class="section-title">About Me</h2>
-    <p class="section-subtitle">Bridging data engineering precision with analytical research thinking.</p>
+    <p class="section-subtitle">Where epidemiological & clinical rigor meets production data engineering.</p>
     <div class="card">
-        <!-- USP STATEMENT -->
         <div class="usp-box">
-            "I help businesses and organizations turn messy, complex data into reliable relational architectures, automated ETL pipelines, and decision-ready Power BI cockpits."
+            "Most data analysts know SQL and Python, but misinterpret clinical confounders, right-censoring, and EHR missingness. Most clinical researchers know medicine, but fight manual spreadsheets. I engineer both."
         </div>
-        <p>I am a Junior Data Analyst and Analytics Engineer currently training in the <strong>Digital Egypt Pioneers Initiative (DEPI Round 5)</strong>, alongside my academic medical studies at <strong>Al-Azhar University</strong>.</p>
-        <p style="margin-top: .8rem;">I don't just visualize surface metrics — I architect the entire data lifecycle. From programmatically extracting and cleaning 15 years of regulatory financial records with Python, to engineering normalized 9-table Star Schemas in MySQL with 121,000+ verified rows, and building interactive Power BI dashboards with drill-through navigation engines.</p>
-        <p style="margin-top: .8rem;">Currently, I serve as <strong>Team Leader, Lead Data Architect & QA Manager</strong> for our DEPI graduation project, directing a 6-member team on the <em>Financial Risk Early Warning System</em> analyzing 20 major US commercial banks across 60 quarters.</p>
+        <p>I build audit-ready healthcare data pipelines, reproducible Python biostatistics & survival engines, and dimensional Power BI analytics systems for Health-Tech teams, clinical investigators, and analytics organizations.</p>
+        <p style="margin-top: .8rem;">Across real-world multi-center hospital cohorts and financial warehouses, my work spans <strong>automated Table 1 hypothesis routing, multivariable logistic regression (aOR), diagnostic ROC-AUC & Youden's J benchmarking, 5.5-year Kaplan-Meier / Cox Proportional Hazards survival modeling</strong>, <strong>HIPAA Safe Harbor cryptographic de-identification</strong>, and <strong>121,000+ row MySQL Star Schemas</strong>.</p>
     </div>
 </section>
 
-<!-- 3. EDUCATION -->
-<section id="education">
-    <h2 class="section-title">Education</h2>
-    <p class="section-subtitle">Academic foundations and analytical clinical research methodology.</p>
+<!-- 3. SELECTED CLINICAL DATA & ANALYTICS PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Selected Clinical Data & Analytics Projects</h2>
+    <p class="section-subtitle">Production systems validated on real multi-center US critical care cohorts, hospital EHR schemas, and regulatory datasets.</p>
 
-    <div class="timeline-card">
-        <div class="timeline-header">
-            <div>
-                <span class="timeline-title">Bachelor of Medicine and Surgery (MBBCh Candidate)</span>
-                <div class="timeline-org">Faculty of Medicine, Al-Azhar University</div>
-            </div>
-            <span class="timeline-date">2025 – 2030 (Expected, Year 2)</span>
+    <!-- Project 1: SUPPORT2 Multi-Center ICU Biostatistics & Survival Flagship -->
+    <div class="card project">
+        <div class="project-header">
+            <h3>Multi-Center US Critical Care Biostatistics & 5.5-Year Survival Engine (SUPPORT2, N = 9,105) <span class="status">CLINICAL FLAGSHIP · REAL US ICU DATA</span></h3>
+        </div>
+        <p class="meta">Python 3.12 · SciPy · Statsmodels · Lifelines · Scikit-Learn · Matplotlib · Vanderbilt Biostatistics / JAMA Cohort (N = 9,105 Patients, 5 US Academic Medical Centers)</p>
+        <div class="tags">
+            <span>N = 9,105 Real ICU Patients</span><span>Automated Table 1</span><span>Multivariable Logistic aOR</span>
+            <span>Physician vs. Model ROC-AUC</span><span>Kaplan-Meier & Cox PH (aHR)</span><span>Schoenfeld PH Diagnostics</span>
         </div>
         <ul>
-            <li>Strong foundation in clinical problem solving, epidemiology, scientific research methodology, and evidence-based analytical thinking.</li>
-            <li>Translating medical diagnostic precision into structured data modeling and diagnostic business intelligence.</li>
+            <li><strong>Cohort & Informative Missingness Architecture:</strong> Engineered a modular CLI statistical & survival engine over <strong>9,105 real critically ill hospitalized adults</strong> across 5 US teaching hospitals (Duke, Beth Israel Boston, UCLA, Case Western, Marshfield Clinic; 48 real clinical variables across <span class="code-pill">ARF/MOSF</span>, <span class="code-pill">COPD/CHF/Cirrhosis</span>, <span class="code-pill">Cancer</span>, and <span class="code-pill">Coma</span>), preserving Missing-Not-At-Random (<span class="code-pill">MNAR</span>) ICU blood-gas and urine-output distributions without global <span class="code-pill">dropna()</span> attrition bias.</li>
+            <li><strong>Confounding Reversal & Collider Discipline (<span class="code-pill">Statsmodels</span> MLE):</strong> Uncovered a critical epidemiological confounding reversal in Metastatic Cancer in-hospital mortality—shifting from an apparently "protective" <span class="code-pill">Crude OR = 0.62</span> (distorted by acute <span class="code-pill">Coma/ARF</span> in the reference pool) to a true harmful <strong><span class="code-pill">Adjusted OR = 1.75</span> (95% CI: 1.38–2.20, p = 2.5 × 10⁻⁶)</strong> while excluding post-baseline <span class="code-pill">DNR</span> collider bias (92.5% post-admission orders).</li>
+            <li><strong>Head-to-Head Physician vs. Statistical Model ROC Benchmark (<span class="code-pill">n = 7,400</span> Shared Cohort):</strong> Evaluated 4 prognostic risk scorers on identical complete-case stays, proving multivariable baseline modeling (<strong><span class="code-pill">ROC-AUC = 0.8250</span></strong>, <span class="code-pill">Youden's J = 0.5030</span>, <span class="code-pill">F1 = 0.6052</span>) outperformed both <strong>attending physicians' bedside survival predictions (<span class="code-pill">AUC = 0.8136</span>)</strong> and <span class="code-pill">APACHE III</span> (<span class="code-pill">AUC = 0.7826</span>) alongside calibrated <span class="code-pill">SUPPORT</span> physiology estimates (<span class="code-pill">AUC = 0.8288</span>).</li>
+            <li><strong>5.5-Year Right-Censored Survival & Crossing-Hazards Audit (<span class="code-pill">Lifelines</span>):</strong> Modeled 6,201 observed deaths and 2,904 right-censored survivors up to 2,029 days (<strong>Omnibus Log-Rank p = 1.35 × 10⁻¹⁴⁰</strong>; median survival: <span class="code-pill">Coma 12d</span>, <span class="code-pill">Cancer 140d</span>, <span class="code-pill">ARF/MOSF 187d</span>, <span class="code-pill">COPD/CHF 634d</span>) and multivariable Cox PH (<strong><span class="code-pill">Harrell's C-index = 0.7004</span></strong>), auditing crossing 60d-to-180d survival trajectories via Schoenfeld residuals and disease-stratified Cox sensitivity models (<span class="code-pill">strata=['dzclass']</span>).</li>
         </ul>
+        <div class="shots">
+            <img src="images/fig1_table1_clinical_profile.png" alt="SUPPORT2 4-Arm Clinical Table 1 & Missingness Profile">
+            <img src="images/fig2_aor_forest_plot.png" alt="Crude vs Multivariable Adjusted Odds Ratio Forest Plot">
+            <img src="images/fig3_physician_vs_algorithm_roc.png" alt="Bedside Physician vs Statistical Model ROC-AUC & Youden Cutoff">
+            <img src="images/fig4_kaplan_meier_and_cox_survival.png" alt="5.5-Year Stratified Kaplan-Meier & Cox Proportional Hazards Suite">
+        </div>
+    </div>
+
+    <!-- Project 2: HIPAA Safe Harbor & Longitudinal EHR Cohort SQL Engine -->
+    <div class="card project">
+        <div class="project-header">
+            <h3>HIPAA Safe Harbor De-Identification & 30-Day Readmission Cohort Pipeline <span class="status">VERIFIED · 2.46s E2E</span></h3>
+        </div>
+        <p class="meta">Python 3.12 · MySQL 8.0 (CTEs & Window Functions) · Vectorized Pandas · HMAC-SHA256 · CMS HRRP & KDIGO/AHA Standards</p>
+        <div class="tags">
+            <span>HIPAA Safe Harbor (18 PHI)</span><span>Salted HMAC-SHA256</span><span>MySQL 8.0 Window CTEs</span>
+            <span>STROBE Waterfall</span><span>GMLOS vs. ALOS</span><span>KDIGO & ACC/AHA Staging</span>
+        </div>
+        <ul>
+            <li><strong>Cryptographic De-Identification & Interval Invariance:</strong> Implemented US HHS HIPAA Safe Harbor (<span class="code-pill">45 CFR § 164.514(b)(2)</span>) across 4 relational EHR tables—scrubbing direct PHI, applying salted <span class="code-pill">HMAC-SHA256</span> pseudonymization, masking all 17 restricted low-population <span class="code-pill">ZIP3</span> prefixes to <span class="code-pill">'000'</span>, top-coding ages &gt;89 into <span class="code-pill">'90+'</span>, and shifting timestamps per patient by <span class="code-pill">[-365, -1]</span> days with programmatic assertions proving <strong>100.0% LOS, inter-admission gap, and 24h lab-window invariance</strong>.</li>
+            <li><strong>Leakage-Free Clinical Cohort SQL:</strong> Engineered multi-CTE MySQL 8.0 window queries evaluating <span class="code-pill">LEAD()</span> readmission intervals across unfiltered admission timelines <em>prior</em> to CMS HRRP index exclusions (<span class="code-pill">1,510 → 923</span> Heart Failure stays; <span class="code-pill">30d Unplanned Readmission = 13.65%</span>) while retaining <span class="code-pill">24.92%</span> informative <span class="code-pill">NT-proBNP</span> missingness via <span class="code-pill">LEFT JOIN ... ON rn = 1</span>.</li>
+            <li><strong>Vectorized Physiological Staging:</strong> Applied zero-loop left-closed <span class="code-pill">pd.cut(right=False, ordered=True)</span> staging across KDIGO 2024 CKD (<span class="code-pill">418 G3a–G5</span> stays) and ACC/AHA hypertension tiers alongside skewness-resistant <span class="code-pill">GMLOS = 6.49d</span> vs. <span class="code-pill">ALOS = 7.59d</span> benchmarking.</li>
+        </ul>
+    </div>
+
+    <!-- Project 3: EWS Flagship -->
+    <div class="card project">
+        <div class="project-header">
+            <h3>Financial Risk Early Warning System (EWS) — 121k-Row Star Schema & Python ETL</h3>
+            <a href="https://github.com/abdalatyf/Financial_Risk_EWS" target="_blank" class="project-link">View GitHub Repository ↗</a>
+        </div>
+        <p class="meta">Python (ETL, Scraping, Cleaning) · MySQL 8.0 (9-Table Star Schema) · Power BI · Git</p>
+        <div class="tags">
+            <span>Team Leader (6 Engineers)</span><span>FFIEC & FRED Ingestion</span><span>Data Cleaning</span>
+            <span>Star Schema (9 Tables)</span><span>121,328 Verified Rows</span><span>1-Click DevOps (.bat)</span>
+        </div>
+        <ul>
+            <li><strong>Econometric Panel & Selective Ingestion:</strong> Led a 6-member team engineering a 60-quarter panel across 20 US commercial banks (2008–2022), cutting raw FFIEC Call Report extraction by <strong>82% (15 GB → 2.7 GB)</strong> via selective schedule whitelisting.</li>
+            <li><strong>Programmatic Anomaly Remediation:</strong> Repaired 639 decimal-mutated Schedule RC-R capital records, converted YTD cumulative income into standalone quarterly flows via <span class="code-pill">.shift(1)</span>, and resolved bank charter mergers via immutable Federal Reserve IDRSSD keys.</li>
+            <li><strong>Production MySQL Warehouse:</strong> Architected 3 Fact tables and 6 Dimension tables (<span class="code-pill">121,328</span> verified records) with transactional parameterized bulk loading and 1-click <span class="code-pill">setup_and_run.bat</span> orchestration.</li>
+        </ul>
+    </div>
+
+    <!-- Project 4: Superstore BI App -->
+    <div class="card project">
+        <div class="project-header">
+            <h3>Executive 5-Page Power BI Analytics Application</h3>
+            <div>
+                <a href="documents/Executive_Superstore_Analytics_Report.pdf" target="_blank" class="project-link">View Full Report (PDF) ↗</a>
+            </div>
+        </div>
+        <p class="meta">Power BI · DAX (19+ Measures) · Power Query (M-Code) · VertiPaq Star Schema · Drill-Through UX</p>
+        <div class="tags">
+            <span>5-Page Architecture</span><span>VertiPaq Optimization</span><span>Field Parameters</span>
+            <span>Cross-Page Drill-Through</span><span>Pop-Out Slicer Modal</span>
+        </div>
+        <ul>
+            <li><strong>Dimensional Modeling & VertiPaq Tuning:</strong> Modeled a clean <span class="code-pill">1:*</span> Star Schema (<span class="code-pill">fOrders</span> + 4 dimensions) with Fixed-Decimal currency typing, safe deduplicated return flags, dynamic Field Parameters, and scoped Z-index filter modals.</li>
+            <li><strong>Decision-Ready Diagnostics:</strong> Isolated the &gt;20% discount margin cliff in Tables/Bookcases, Q4 fulfillment bottlenecks (3.8 → 5.6+ shipping days), and transit-packaging vs. product-defect return divergence.</li>
+        </ul>
+        <div class="shots-compact">
+            <img src="images/superstore-overview.png" alt="Executive Overview" onerror="this.style.display='none'">
+            <img src="images/superstore-products.png" alt="Product Performance" onerror="this.style.display='none'">
+            <img src="images/superstore-customers.png" alt="Customer Insights" onerror="this.style.display='none'">
+            <img src="images/superstore-returns.png" alt="Returns and Quality Analysis" onerror="this.style.display='none'">
+        </div>
     </div>
 </section>
 
 <!-- 4. SKILLS -->
 <section id="skills">
-    <h2 class="section-title">Technical Skills</h2>
-    <p class="section-subtitle">Core technical stack across data engineering, relational modeling, and business intelligence.</p>
+    <h2 class="section-title">Technical & Clinical Stack</h2>
+    <p class="section-subtitle">End-to-end capabilities across clinical biostatistics, healthcare data privacy, SQL warehousing, and executive BI.</p>
     <div class="skills-grid">
         <div class="card skill">
-            <h3>⚙️ Data Engineering & Python</h3>
+            <h3>🧬 Clinical Biostatistics & Survival</h3>
+            <span class="chip">SciPy (Automated Table 1)</span>
+            <span class="chip">Statsmodels (Logistic aOR)</span>
+            <span class="chip">Lifelines (Kaplan-Meier & Cox PH)</span>
+            <span class="chip">ROC-AUC & Youden's J</span>
+            <span class="chip">Schoenfeld PH Diagnostics</span>
+            <span class="chip">Confounding & Collider Control</span>
+        </div>
+        <div class="card skill">
+            <h3>🏥 EHR Domain & Data Privacy</h3>
+            <span class="chip">MIMIC-IV & SUPPORT2</span>
+            <span class="chip">ICD-10-CM & LOINC</span>
+            <span class="chip">KDIGO & ACC/AHA Staging</span>
+            <span class="chip">HIPAA Safe Harbor</span>
+            <span class="chip">Salted HMAC-SHA256</span>
+            <span class="chip">ALOS / GMLOS / 30d Readmissions</span>
+        </div>
+        <div class="card skill">
+            <h3>🗄️ Python ETL & SQL Warehousing</h3>
             <span class="chip">Python 3.12</span>
-            <span class="chip">Data Cleaning</span>
-            <span class="chip">Web Scraping</span>
-            <span class="chip">Pandas</span>
-            <span class="chip">NumPy</span>
-            <span class="chip">Automated ETL Pipelines</span>
-            <span class="chip">BeautifulSoup</span>
-            <span class="chip">yfinance API</span>
-            <span class="chip">CLI & Batch Scripts</span>
-        </div>
-        <div class="card skill">
-            <h3>🗄️ Database Architecture & SQL</h3>
+            <span class="chip">Pandas & NumPy (Vectorized)</span>
             <span class="chip">MySQL 8.0</span>
-            <span class="chip">Star Schema Design (3 Facts, 6 Dims)</span>
-            <span class="chip">3NF Normalization</span>
-            <span class="chip">Composite Keys</span>
-            <span class="chip">Complex Joins</span>
-            <span class="chip">CTEs</span>
-            <span class="chip">Window Functions</span>
+            <span class="chip">Window Functions & CTEs</span>
+            <span class="chip">Star Schema & 3NF</span>
+            <span class="chip">CLI & Automated Unit Tests</span>
         </div>
         <div class="card skill">
-            <h3>📊 BI & Visualization</h3>
+            <h3>📊 Executive BI & Visualization</h3>
             <span class="chip">Power BI Desktop</span>
-            <span class="chip">Power BI Service</span>
-            <span class="chip">DAX Measures</span>
+            <span class="chip">Advanced DAX</span>
             <span class="chip">Power Query (M-Code)</span>
             <span class="chip">VertiPaq Optimization</span>
-            <span class="chip">Field Parameters</span>
-            <span class="chip">Drill-Through Engine</span>
-            <span class="chip">Advanced Excel</span>
-        </div>
-        <div class="card skill">
-            <h3>🛠️ DevOps & Workflow</h3>
-            <span class="chip">Git & GitHub</span>
-            <span class="chip">VS Code</span>
-            <span class="chip">Batch Scripts (.bat)</span>
-            <span class="chip">.env Security</span>
-            <span class="chip">Code QA & Review</span>
-            <span class="chip">Agile Leadership</span>
+            <span class="chip">Matplotlib / Seaborn (300-DPI)</span>
+            <span class="chip">Drill-Through UX</span>
         </div>
     </div>
 </section>
 
-<!-- 5. EXPERIENCE -->
+<!-- 5. OFFERED SERVICES -->
+<section id="services">
+    <h2 class="section-title">Consulting & Engineering Services</h2>
+    <p class="section-subtitle">Specialized deliverables for US, UK, and European Health-Tech startups, CROs, and analytics teams.</p>
+    <div class="grid-services">
+        <div class="card service">
+            <div class="icon">📈</div>
+            <h3>Clinical Biostatistics & Survival Analysis</h3>
+            <p>Publication-ready Table 1 generation, multivariable logistic regression (aOR Forest plots), diagnostic ROC-Youden evaluation, and Kaplan-Meier / Cox PH survival modeling in reproducible Python.</p>
+        </div>
+        <div class="card service">
+            <div class="icon">🛡️</div>
+            <h3>EHR Cohort SQL & HIPAA Pipelines</h3>
+            <p>Multi-table hospital cohort extraction (STROBE cascades, 24h index biomarkers, 30-day readmissions) paired with HIPAA Safe Harbor HMAC-SHA256 pseudonymization and interval-preserving date shifting.</p>
+        </div>
+        <div class="card service">
+            <div class="icon">📊</div>
+            <h3>Healthcare & Executive Power BI</h3>
+            <p>High-performance 1:* Star Schema data models, advanced DAX clinical/financial KPIs (ALOS, GMLOS, O/E risk ratios), dynamic field parameters, and interactive drill-through cockpits.</p>
+        </div>
+        <div class="card service">
+            <div class="icon">⚙️</div>
+            <h3>Automated Python ETL & Data Cleaning</h3>
+            <p>Deterministic, test-driven Python pipelines that clean messy registries, preserve informative clinical missingness, validate schema assertions, and bulk-load relational warehouses.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. EXPERIENCE -->
 <section id="experience">
-    <h2 class="section-title">Experience & Roles</h2>
-    <p class="section-subtitle">Hands-on technical leadership and end-to-end project execution.</p>
+    <h2 class="section-title">Experience & Technical Leadership</h2>
+    <p class="section-subtitle">Applied AI evaluation, multi-engineer data architecture leadership, and production QA.</p>
+
+    <div class="timeline-card">
+        <div class="timeline-header">
+            <div>
+                <span class="timeline-title">AI Evaluation & Multimodal RLHF Specialist (Contract)</span>
+                <div class="timeline-org">Outlier AI — Remote</div>
+            </div>
+            <span class="timeline-date">Nov 2026 – Present</span>
+        </div>
+        <ul>
+            <li>Audit Large Language Model outputs across analytical reasoning, Python/SQL logic, and scientific accuracy against strict multi-dimensional rubrics, delivering calibrated preference rankings and failure-mode critiques.</li>
+        </ul>
+    </div>
 
     <div class="timeline-card">
         <div class="timeline-header">
             <div>
                 <span class="timeline-title">Team Leader, Lead Data Architect & QA Manager</span>
-                <div class="timeline-org">Financial Risk Early Warning System (DEPI Graduation Project)</div>
+                <div class="timeline-org">Financial Risk Early Warning System (MCIT DEPI Capstone)</div>
             </div>
-            <span class="timeline-date">Sept 2026 – Present</span>
+            <span class="timeline-date">Jul 2026 – Dec 2026</span>
         </div>
         <ul>
-            <li><strong>Cross-Functional Leadership:</strong> Directing a 6-member team through agile sprints, architectural reviews, and code QA standards for an econometric panel covering 20 major US commercial banks over 60 quarters (2008–2022).</li>
-            <li><strong>Automated Ingestion & Web Scraping:</strong> Built automated Python ingestion pipelines utilizing <span class="code-pill">yfinance</span>, <span class="code-pill">requests</span>, and selective regex extraction across 60 bulk FFIEC Call Report ZIP archives and FRED macroeconomic series.</li>
-            <li><strong>Data Cleaning & Anomaly Remediation:</strong> Resolved complex bank charter mergers using Federal Reserve IDRSSD keys, converted cumulative YTD income into true quarterly net income via <span class="code-pill">.shift(1)</span>, and programmatically repaired 639 distorted Schedule RC-R capital ratio records.</li>
-            <li><strong>Star Schema Modeling:</strong> Architected a normalized 9-table data warehouse in MySQL (3 facts, 6 dimensions) populated with 121,328 verified records via transactional bulk loading.</li>
-            <li><strong>DevOps Automation:</strong> Engineered a 1-click <span class="code-pill">setup_and_run.bat</span> deployment script automating venv creation, dependency installation, dynamic relative path resolution, and sequential ETL execution.</li>
+            <li>Directed a 6-member analytics engineering team across agile sprints, Python ETL code reviews, MySQL Star Schema design (121,328 verified records), and executive Power BI delivery.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- 7. EDUCATION & CREDENTIALS (CLEANLY AT BOTTOM) -->
+<section id="education">
+    <h2 class="section-title">Education & Credentials</h2>
+    <p class="section-subtitle">Formal medical domain foundation and intensive data engineering credentials.</p>
+
+    <div class="timeline-card">
+        <div class="timeline-header">
+            <div>
+                <span class="timeline-title">Bachelor of Medicine and Surgery (MBBCh) Candidate</span>
+                <div class="timeline-org">Faculty of Medicine, Al-Azhar University — Cairo, Egypt</div>
+            </div>
+            <span class="timeline-date">Expected 2030</span>
+        </div>
+        <ul>
+            <li>Rigorous foundation in human physiology, systemic pathology, clinical pharmacology, epidemiology, biostatistical study design, and evidence-based clinical reasoning.</li>
         </ul>
     </div>
 
     <div class="timeline-card">
         <div class="timeline-header">
             <div>
-                <span class="timeline-title">Data Analyst Trainee</span>
-                <div class="timeline-org">Digital Egypt Pioneers Initiative (DEPI Round 5)</div>
+                <span class="timeline-title">Healthcare Data Integration & Analytics · Professional Data Analyst Track</span>
+                <div class="timeline-org">Coursera Healthcare Analytics · Ministry of Communications & IT (DEPI)</div>
             </div>
-            <span class="timeline-date">July 2026 – Present</span>
+            <span class="timeline-date">2026</span>
         </div>
         <ul>
-            <li>Underwent intensive training in SQL database querying, exploratory data analysis, Power BI data visualization, and freelance client delivery.</li>
-            <li>Engineered production-grade mini-projects including an executive 5-page Superstore business intelligence application with Power Query text hygiene, VertiPaq compression typing, and circular drill-through architecture.</li>
+            <li>Multi-table EHR relational integration, clinical laboratory & pharmacy claims wrangling in Python/SQL, dimensional Star Schema warehousing, and executive Power BI engineering.</li>
         </ul>
     </div>
 </section>
 
-<!-- 6. OFFERED SERVICES -->
-<section id="services">
-    <h2 class="section-title">Offered Services</h2>
-    <p class="section-subtitle">Concrete data solutions delivered for businesses and clients.</p>
-    <div class="grid-services">
-        <div class="card service">
-            <div class="icon">📊</div>
-            <h3>Power BI Executive Dashboards</h3>
-            <p>Transform disjointed spreadsheets into interactive, multi-page analytical cockpits with custom grid layouts, dynamic DAX measures, field parameters, and drill-through navigation.</p>
-        </div>
-        <div class="card service">
-            <div class="icon">🗄️</div>
-            <h3>Database Architecture & Star Schemas</h3>
-            <p>Design normalized relational databases (MySQL/PostgreSQL) and dimensional models (facts and dimensions) optimized for analytical speed and clean reporting.</p>
-        </div>
-        <div class="card service">
-            <div class="icon">🧹</div>
-            <h3>Data Cleaning & Automated ETL</h3>
-            <p>Build automated Python scripts (Pandas, NumPy) and Power Query pipelines that detect outliers, deduplicate records, fix broken formats, and output audit-ready datasets without manual human error.</p>
-        </div>
-        <div class="card service">
-            <div class="icon">🌐</div>
-            <h3>Web Scraping & Data Extraction</h3>
-            <p>Develop automated scrapers (BeautifulSoup, Requests, APIs) to extract public registries, market benchmarks, and web archives into structured databases and CSV files.</p>
-        </div>
-    </div>
-</section>
-
-<!-- 7. PROJECTS -->
-<section id="projects">
-    <h2 class="section-title">Featured Projects</h2>
-    <p class="section-subtitle">Deep case studies demonstrating data cleaning, web scraping, modeling, and dashboard design.</p>
-
-    <!-- Project 1: EWS Flagship -->
-    <div class="card project">
-        <div class="project-header">
-            <h3>Financial Risk Early Warning System (EWS) <span class="status">FLAGSHIP · IN PROGRESS</span></h3>
-            <a href="https://github.com/abdalatyf/Financial_Risk_EWS" target="_blank" class="project-link">View GitHub Repository ↗</a>
-        </div>
-        <p class="meta">Python (ETL, Scraping, Cleaning) · MySQL (Star Schema) · Power BI · Git · DEPI Graduation Project (Sept 2026 – Present)</p>
-        <div class="tags">
-            <span>Team Leader</span><span>Web Scraping</span><span>Data Cleaning</span><span>FFIEC Call Reports</span>
-            <span>Star Schema (9 Tables)</span><span>121,328 Records</span><span>DevOps (.bat)</span>
-        </div>
-        <ul>
-            <li><strong>Core Analytical Objective:</strong> Engineered an econometric panel analyzing 20 major US commercial banks over 60 quarters (2008–2022 = 1,200 bank-quarters) to prove that the March 2023 Silicon Valley Bank collapse was mathematically predictable quarters prior.</li>
-            <li><strong>Web Scraping & Selective Ingestion:</strong> Built automated Python extractors utilizing <span class="code-pill">yfinance</span> (backed by <span class="code-pill">requests</span> and <span class="code-pill">urllib3</span>) and regex archive parsing (<span class="code-pill">zipfile</span>, <span class="code-pill">glob</span>). Selective schedule whitelisting (<span class="code-pill">POR</span>, <span class="code-pill">RC</span>, <span class="code-pill">RI</span>) slashed raw disk extraction from 15 GB down to 2.7 GB (82% reduction).</li>
-            <li><strong>Multi-Source Market Data Aggregation:</strong> Extracted historical equity data across active banks and delisted entities (SIVB, Signature Bank, Silvergate, PacWest) while pruning zombie trading noise post-receivership to protect model return integrity.</li>
-            <li><strong>Extensive Data Cleaning & Anomaly Remediation:</strong>
-                <ul>
-                    <li><em>Schedule RC-R Ratio Repair:</em> Programmatically detected and repaired decimal vs. percentage mutations (e.g. 0.1245 vs. 12.45%), recovering exactly 639 distorted capital records.</li>
-                    <li><em>Cumulative YTD Conversion:</em> Converted Schedule RI cumulative figures into true quarterly standalone values using <span class="code-pill">.shift(1).fillna(0)</span> partitioned by bank and year.</li>
-                    <li><em>Loan Sector Reconciliation:</em> Dynamically reconciled residual variance across 16 loan sectors into <span class="code-pill">16_All_Other</span>, preserving balance sheet identity across all bank-quarters.</li>
-                    <li><em>Entity Tracking via Federal Reserve IDRSSD:</em> Replaced unstable FDIC certificates with immutable IDRSSD keys, preventing broken time series across bank mergers (e.g. NYCB acquiring Flagstar, PacWest into Banc of California).</li>
-                </ul>
-            </li>
-            <li><strong>Production Star Schema (121,328 Records):</strong> Designed a 9-table data warehouse in MySQL with 3 Facts (<span class="code-pill">fact_financials</span>: 23,803 rows; <span class="code-pill">fact_loan_balances</span>: 18,844 rows; <span class="code-pill">fact_daily_market</span>: 74,525 rows) and 6 Dimensions (<span class="code-pill">dim_bank</span>, <span class="code-pill">dim_quarter</span>, <span class="code-pill">dim_date</span>, <span class="code-pill">dim_financial_metric</span>, <span class="code-pill">dim_loan_sector</span>, <span class="code-pill">dim_macro_fed_rates</span>).</li>
-            <li><strong>1-Click DevOps Orchestration:</strong> Authored <span class="code-pill">setup_and_run.bat</span> providing 5-step end-to-end automation (venv creation, dependency sync, relative path resolution, and transactional bulk loading with interactive CLI safety prompts).</li>
-        </ul>
-    </div>
-
-    <!-- Project 2: Superstore BI App -->
-    <div class="card project">
-        <div class="project-header">
-            <h3>Executive Superstore Analytics Application</h3>
-            <div>
-                <a href="documents/Executive_Superstore_Analytics_Report.pdf" target="_blank" class="project-link">View Full Report (PDF) ↗</a>
-            </div>
-        </div>
-        <p class="meta">Power BI · DAX · Power Query (Data Cleaning) · Dimensional Modeling · UI/UX Design · DEPI Mini-Project (August 2026)</p>
-        <div class="tags">
-            <span>Data Cleaning</span><span>5-Page Architecture</span><span>VertiPaq Optimization</span><span>Field Parameters</span>
-            <span>Drill-Through</span><span>Azure Maps</span><span>Pop-Out Filter Modal</span>
-        </div>
-        <ul>
-            <li><strong>Power Query Data Cleaning & Text Hygiene:</strong> Executed <span class="code-pill">Text.Trim</span> and <span class="code-pill">Text.Clean</span> to remove invisible ASCII control characters, applied <span class="code-pill">Text.Proper</span> across categories, imputed <span class="code-pill">"Unknown"</span> for missing postal codes, and derived <span class="code-pill">Shipping Days</span> during ingestion to offload DAX runtime.</li>
-            <li><strong>VertiPaq Compression Strict Typing:</strong> Cast dates strictly as <span class="code-pill">Date</span> (dropping time components) and monetary metrics as <span class="code-pill">Fixed Decimal Number</span> (Currency 19,4) to minimize dictionary size and eliminate floating-point rounding errors.</li>
-            <li><strong>Safe Dimensional Returns Merge:</strong> Deduplicated raw returns on Order ID and executed a Left Outer merge into <span class="code-pill">fOrders</span> with a binary flag (<span class="code-pill">0/1</span>), eliminating hazardous Many-to-Many physical relationships while preserving optimal query speeds.</li>
-            <li><strong>Star Schema Modeling:</strong> Architected fact table <span class="code-pill">fOrders</span> connected via 1:* single cross-filter relationships to 4 dimensions: <span class="code-pill">dCustomers</span>, <span class="code-pill">dProducts</span>, <span class="code-pill">dAddress</span> (surrogate key), and a dedicated calendar table <span class="code-pill">dDate</span>.</li>
-            <li><strong>High-Impact DAX Engine:</strong> Programmed dynamic breadcrumb tooltips (<span class="code-pill">Location Label</span>), defect diagnostics (<span class="code-pill">Item Return Rate %</span> vs. Order Return Rate), time-intelligence (<span class="code-pill">Sales YoY %</span> via <span class="code-pill">SAMEPERIODLASTYEAR</span>), and single-select horizontal Field Parameter strips (<span class="code-pill">Scatter Y-Axis</span>).</li>
-            <li><strong>Pop-Out Filter Modal:</strong> Built full-canvas 50% opacity backdrop modal with Z-index isolation and scoped bookmark controls (<span class="code-pill">Data unchecked</span>) to preserve user-selected slicer values.</li>
-            <li><strong>Cross-Page Drill-Through Pathways:</strong> Engineered multi-directional drill-throughs enabling leadership to jump seamlessly from high-level Overview down into Products, Customers, Shipping, and Returns.</li>
-            <li><strong>Key Executive Findings Uncovered:</strong>
-                <ul>
-                    <li><em>The "Discount Trap" in Tables & Bookcases:</em> Proved discounts > 20% caused complete profitability collapse, destroying margin without sustainable volume gains.</li>
-                    <li><em>Q4 Warehouse Fulfillment Bottleneck:</em> Isolated a seasonal spike in Standard Class shipping (3.8 → 5.6+ days) every Nov–Dec, justifying temporary warehouse staffing.</li>
-                    <li><em>Packaging vs. Defect Divergence:</em> Discovered Technology items had high Order Return Rates but low Item Return Rates, diagnosing transit packaging damage rather than manufactured product defects.</li>
-                </ul>
-            </li>
-        </ul>
-        <div class="shots">
-            <img src="images/superstore-overview.png" alt="Executive Overview" onerror="this.style.display='none'">
-            <img src="images/superstore-products.png" alt="Product Performance" onerror="this.style.display='none'">
-            <img src="images/superstore-customers.png" alt="Customer Insights" onerror="this.style.display='none'">
-            <img src="images/superstore-returns.png" alt="Returns and Quality Analysis" onerror="this.style.display='none'">
-            <img src="images/superstore-shipping.png" alt="Shipping Operations" onerror="this.style.display='none'">
-        </div>
-    </div>
-</section>
-
-
-<!-- 9. CONTACT INFORMATION & CALL TO ACTION -->
+<!-- 8. CONTACT -->
 <section id="contact">
     <div class="contact">
-        <h2>Ready to build reliable data pipelines and interactive dashboards?</h2>
-        <p>Whether you need automated Python data cleaning, web scraping, a clean MySQL Star Schema, or an executive Power BI dashboard, let's connect and discuss your project.</p>
+        <h2>Need clinical biostatistics, HIPAA-safe EHR pipelines, or executive Power BI?</h2>
+        <p>Send a brief note outlining your cohort, database schema, or reporting bottleneck (no PHI required) for a fast, practical architecture review within 24 hours.</p>
         <div class="contact-links">
-            <a href="tel:+201146824957">📞 +20 114 682 4957</a>
-            <a href="https://wa.me/201146824957" target="_blank">💬 WhatsApp</a>
             <a href="mailto:Abdalatyfahmed@gmail.com">📩 Abdalatyfahmed@gmail.com</a>
             <a href="https://linkedin.com/in/abdalatyf" target="_blank">LinkedIn</a>
             <a href="https://github.com/abdalatyf" target="_blank">GitHub</a>
-            <a href="https://mostaql.com/u/abdalatyf" target="_blank">Mostaql</a>
+            <a href="https://wa.me/201146824957" target="_blank">💬 WhatsApp</a>
         </div>
     </div>
 </section>
 
 <footer>
-    <p>© 2026 Abdalatyf Ahmed Ibrahim · Built with clean, framework-free HTML & CSS · Hosted on GitHub Pages</p>
+    <p>© 2026 Abdalatyf Ahmed Ibrahim · Healthcare Data Engineering & Clinical Biostatistics · Hosted on GitHub Pages</p>
 </footer>
 
 </body>
