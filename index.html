@@ -149,6 +149,7 @@
     <div class="card project">
         <div class="project-header">
             <h3>Multi-Center US Critical Care Biostatistics & 5.5-Year Survival Engine (SUPPORT2, N = 9,105) <span class="status">CLINICAL FLAGSHIP · REAL US ICU DATA</span></h3>
+            <a href="https://github.com/abdalatyf/support2-icu-biostatistics-survival" target="_blank" class="project-link">View GitHub Repository ↗</a>
         </div>
         <p class="meta">Python 3.12 · SciPy · Statsmodels · Lifelines · Scikit-Learn · Matplotlib · Vanderbilt Biostatistics / JAMA Cohort (N = 9,105 Patients, 5 US Academic Medical Centers)</p>
         <div class="tags">
@@ -169,21 +170,25 @@
         </div>
     </div>
 
-    <!-- Project 2: HIPAA Safe Harbor & Longitudinal EHR Cohort SQL Engine -->
+    <!-- Project 2: Real MIMIC-IV HIPAA Safe Harbor & Longitudinal EHR Cohort SQL Engine -->
     <div class="card project">
         <div class="project-header">
-            <h3>HIPAA Safe Harbor De-Identification & 30-Day Readmission Cohort Pipeline <span class="status">VERIFIED · 2.46s E2E</span></h3>
+            <h3>PhysioNet MIMIC-IV (v2.2) — HIPAA Safe Harbor, 24h Biomarker & 30-Day Readmission Pipeline <span class="status">REAL BETH ISRAEL EHR · 107k LABS</span></h3>
+            <a href="https://github.com/abdalatyf/mimic4-hipaa-ehr-cohort-pipeline" target="_blank" class="project-link">View GitHub Repository ↗</a>
         </div>
-        <p class="meta">Python 3.12 · MySQL 8.0 (CTEs & Window Functions) · Vectorized Pandas · HMAC-SHA256 · CMS HRRP & KDIGO/AHA Standards</p>
+        <p class="meta">Python 3.12 · MySQL 8.0 / SQLite Window CTEs · Vectorized Pandas · HMAC-SHA256 · PhysioNet MIMIC-IV v2.2 (100 ICU Patients, 275 Admissions, 107,727 Lab Events)</p>
         <div class="tags">
-            <span>HIPAA Safe Harbor (18 PHI)</span><span>Salted HMAC-SHA256</span><span>MySQL 8.0 Window CTEs</span>
-            <span>STROBE Waterfall</span><span>GMLOS vs. ALOS</span><span>KDIGO & ACC/AHA Staging</span>
+            <span>Real MIMIC-IV v2.2 EHR</span><span>HIPAA Safe Harbor</span><span>Salted HMAC-SHA256</span>
+            <span>Cross-Era ICD-9/10 HF</span><span>2021 Race-Free CKD-EPI</span><span>ALOS 6.59d vs. GMLOS 4.11d</span>
         </div>
         <ul>
-            <li><strong>Cryptographic De-Identification & Interval Invariance:</strong> Implemented US HHS HIPAA Safe Harbor (<span class="code-pill">45 CFR § 164.514(b)(2)</span>) across 4 relational EHR tables—scrubbing direct PHI, applying salted <span class="code-pill">HMAC-SHA256</span> pseudonymization, masking all 17 restricted low-population <span class="code-pill">ZIP3</span> prefixes to <span class="code-pill">'000'</span>, top-coding ages &gt;89 into <span class="code-pill">'90+'</span>, and shifting timestamps per patient by <span class="code-pill">[-365, -1]</span> days with programmatic assertions proving <strong>100.0% LOS, inter-admission gap, and 24h lab-window invariance</strong>.</li>
-            <li><strong>Leakage-Free Clinical Cohort SQL:</strong> Engineered multi-CTE MySQL 8.0 window queries evaluating <span class="code-pill">LEAD()</span> readmission intervals across unfiltered admission timelines <em>prior</em> to CMS HRRP index exclusions (<span class="code-pill">1,510 → 923</span> Heart Failure stays; <span class="code-pill">30d Unplanned Readmission = 13.65%</span>) while retaining <span class="code-pill">24.92%</span> informative <span class="code-pill">NT-proBNP</span> missingness via <span class="code-pill">LEFT JOIN ... ON rn = 1</span>.</li>
-            <li><strong>Vectorized Physiological Staging:</strong> Applied zero-loop left-closed <span class="code-pill">pd.cut(right=False, ordered=True)</span> staging across KDIGO 2024 CKD (<span class="code-pill">418 G3a–G5</span> stays) and ACC/AHA hypertension tiers alongside skewness-resistant <span class="code-pill">GMLOS = 6.49d</span> vs. <span class="code-pill">ALOS = 7.59d</span> benchmarking.</li>
+            <li><strong>Real Hospital EHR & Cryptographic Safe Harbor Gate:</strong> Engineered a 3-stage pipeline over <strong>real Beth Israel Deaconess Medical Center (<span class="code-pill">MIMIC-IV v2.2</span>)</strong> exports—enforcing salted <span class="code-pill">HMAC-SHA256</span> pseudonymization across 5 relational tables, 17-prefix restricted <span class="code-pill">ZIP3</span> masking, <span class="code-pill">'90+'</span> age top-coding, and deterministic <span class="code-pill">[-365, -1]</span> day shifting with programmatic assertions proving <strong>100.0% LOS, inter-admission gap, and 24h lab-window invariance</strong>.</li>
+            <li><strong>Cross-Era ICD-9/10 Harmonization & Readmission Window SQL:</strong> Evaluated <span class="code-pill">LEAD()</span> across all 275 chronological hospital stays <em>prior</em> to CMS HRRP exclusions (<span class="code-pill">275 → 254</span> eligible index stays; <span class="code-pill">61 → 54</span> Heart Failure stays harmonizing <span class="code-pill">ICD-9 428*</span> &amp; <span class="code-pill">ICD-10 I50*</span>), uncovering a <strong>27.78% 30-day unplanned readmission rate in Heart Failure</strong> vs. 17.00% in non-HF stays while preserving informative 24h lab missingness (<span class="code-pill">Creatinine 17.7%</span> vs. <span class="code-pill">NT-proBNP 97.6%</span> missing) via <span class="code-pill">LEFT JOIN ... ON rn = 1</span>.</li>
+            <li><strong>Vectorized 2021 CKD-EPI &amp; GMLOS Benchmarking:</strong> Implemented zero-loop 2021 race-free CKD-EPI <span class="code-pill">eGFR</span> computation and left-closed <span class="code-pill">pd.cut(right=False, ordered=True)</span> KDIGO 2024 staging (<span class="code-pill">69 G3a–G5</span> stays), demonstrating right-skewed inpatient utilization (<span class="code-pill">ALOS = 6.59d</span> vs. CMS <span class="code-pill">GMLOS = 4.11d</span>).</li>
         </ul>
+        <div class="shots" style="grid-template-columns: 1fr;">
+            <img src="images/mimic4_cohort_and_staging_audit.png" alt="PhysioNet MIMIC-IV v2.2 STROBE, GMLOS, 2021 CKD-EPI KDIGO & 30-Day Readmission Audit">
+        </div>
     </div>
 
     <!-- Project 3: EWS Flagship -->
