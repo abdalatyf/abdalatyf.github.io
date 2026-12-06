@@ -143,9 +143,35 @@
 <!-- 3. SELECTED CLINICAL DATA & ANALYTICS PROJECTS -->
 <section id="projects">
     <h2 class="section-title">Selected Clinical Data & Analytics Projects</h2>
-    <p class="section-subtitle">Production systems validated on real multi-center US critical care cohorts, hospital EHR schemas, and regulatory datasets.</p>
+    <p class="section-subtitle">Production systems validated on real multi-center US critical care cohorts, national Medicare HRRP benchmarks, hospital EHR schemas, and regulatory datasets.</p>
 
-    <!-- Project 1: SUPPORT2 Multi-Center ICU Biostatistics & Survival Flagship -->
+    <!-- Project 1: US Hospital Operations, CMS HRRP Quality & 30-Day Readmissions BI Suite -->
+    <div class="card project">
+        <div class="project-header">
+            <h3>US Hospital Operations, CMS HRRP Quality & 30-Day Readmissions BI Suite <span class="status">FLAGSHIP POWER BI · 3,055 US HOSPITALS + 101k STAYS</span></h3>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a href="demos/hospital_vbc_360.html" target="_blank" class="project-link">Live Interactive Preview ↗</a>
+                <a href="https://github.com/abdalatyf/us-hospital-vbc-hrrp-powerbi-suite" target="_blank" class="project-link">View GitHub Repository ↗</a>
+            </div>
+        </div>
+        <p class="meta">Power BI Project (.pbip / TMDL / PBIR · 0 Schema Errors) · Russo &amp; Ferrari DAX · SQLite Star Schema · CMS FY 2026 HRRP (3,055 Hospitals) + UCI 130-US Hospitals (N = 101,766 Stays)</p>
+        <div class="tags">
+            <span>3,055 US Medicare Hospitals</span><span>N = 101,766 Real Stays</span><span>Decoupled Dual Star Schema</span>
+            <span>CMS &lt;11 MNAR Audit</span><span>ALOS 4.40d vs. GMLOS 3.47d</span><span>PBIP / TMDL / PBIR</span>
+        </div>
+        <ul>
+            <li><strong>Decoupled Dual Kimball Star Architecture (<span class="code-pill">20/20</span> Automated Tests):</strong> Modeled <strong>CMS FY 2026 HRRP</strong> (<span class="code-pill">18,330</span> facility-condition pairs across <span class="code-pill">3,055</span> hospitals &amp; <span class="code-pill">51</span> jurisdictions) and <strong>UCI 130-US Hospitals</strong> (<span class="code-pill">101,766</span> encounters across <span class="code-pill">71,518</span> patients) with 9 strictly single-direction (<span class="code-pill">Dim 1 → Fact *</span>) relationships, fixed-point <span class="code-pill">decimal</span> precision, and zero cross-star chasm traps or fabricated joins.</li>
+            <li><strong>CMS Small-Cell MNAR Suppression Discovery:</strong> Audited <span class="code-pill">3,683 / 11,720</span> scored CMS pairs (<span class="code-pill">82.5%</span> of Hip/Knee Arthroplasty) where CMS suppresses <span class="code-pill">Number_of_Discharges</span> whenever readmissions are <span class="code-pill">&lt; 11</span>—proving why <span class="code-pill">CMS Median ERR (0.9973)</span> across all <span class="code-pill">11,720</span> scored pairs (<span class="code-pill">48.15%</span> penalized; <span class="code-pill">18.00%</span> severe <span class="code-pill">ERR &gt; 1.10</span>) avoids severe upward bias in discharge-weighted ERR.</li>
+            <li><strong>CMS-Aligned Denominators, Skewness &amp; Clinical Drill-Through:</strong> Excluded <span class="code-pill">4,551</span> Expired, Hospice, and Short-Term Transfer stays (<span class="code-pill">97,215</span> eligible index stays; <strong><span class="code-pill">11.29%</span> 30-day readmission rate</strong> vs. <span class="code-pill">8.86%</span> first-encounter patient sensitivity), paired <span class="code-pill">ALOS (4.40d)</span> with outer-guarded <span class="code-pill">GMLOS (3.47d)</span>, enforced <span class="code-pill">Sort by Column</span> across HbA1c/Glucose/Age stages, and wired <span class="code-pill">Keep all filters = On</span> drill-through to real patient outreach queues.</li>
+        </ul>
+        <div class="shots" style="grid-template-columns: repeat(3, 1fr);">
+            <img src="images/pbi_cms_hrrp_page1.png" alt="Page 1 — Executive CMS FY 2026 HRRP Scorecard (3,055 US Hospitals)">
+            <img src="images/pbi_clinical_quality_page2.png" alt="Page 2 — Clinical Quality, ALOS vs GMLOS & Ordered Glycemic Staging (101,766 Stays)">
+            <img src="images/pbi_patient_drillthrough_page3.png" alt="Page 3 — 72-Hour Post-Discharge Patient Cohort Drill-Through">
+        </div>
+    </div>
+
+    <!-- Project 2: SUPPORT2 Multi-Center ICU Biostatistics & Survival Flagship -->
     <div class="card project">
         <div class="project-header">
             <h3>Multi-Center US Critical Care Biostatistics & 5.5-Year Survival Engine (SUPPORT2, N = 9,105) <span class="status">CLINICAL FLAGSHIP · REAL US ICU DATA</span></h3>
